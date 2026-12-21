@@ -7,7 +7,8 @@
     "scheme": "ayomama",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.biodun42.ayomama"
     },
     "android": {
       "adaptiveIcon": {
